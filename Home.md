@@ -8,7 +8,7 @@ Welcome to the iv1201-arch-project wiki!
 - [ ] how the project is developed
      - [x] issues backlog
      - [ ] architectural desicions
-     - [ ] how db is set up
+     - [ ] how db is set up (mentioned a bit in backend, but should also be mentioned in docker i think)
 - [x] why does the project look like this (not a lot to say i think?)
 
 
