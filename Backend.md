@@ -20,4 +20,4 @@ If the server is throwing errors caused by JPA trying to create primary keys tha
 
 
 # Database
-The database is running PostgreSQL. It is during development run in a Docker container that can easily be started without any configuration except for installing Docker. The database needs a build script when starting up the first time, and an example database that can be used for development can be received from one of the developers working on the project.
+The database is running PostgreSQL. It is during development run in a Docker container that can easily be started without any configuration except for installing Docker. The database needs a build script when starting up the first time, and an example database that can be used for development can be received from one of the developers working on the project. The name and location of the startup script can be found in the `docker-compose` file in the project.
