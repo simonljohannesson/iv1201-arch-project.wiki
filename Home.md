@@ -1,6 +1,6 @@
 Welcome to the iv1201-arch-project wiki!
-- [ ] deploy - victor
-- [ ] frontend - victor 
+- [x] deploy - victor
+- [x] frontend - victor 
 - [ ] backend
 - [ ] docker
 - [ ] GitHub branches
