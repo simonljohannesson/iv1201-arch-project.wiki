@@ -1,1 +1,12 @@
 Welcome to the iv1201-arch-project wiki!
+- [ ] deploy
+- [ ] frontend
+- [ ] backend
+- [ ] docker
+- [ ] GitHub branches
+- [ ] What exist in the project
+- [ ] how the project is developed
+     - [ ] issues backlog
+     - [ ] architectural desicions
+     - [ ] how db is set up
+- [ ] why does the project look like this 
